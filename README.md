@@ -6,7 +6,7 @@
 
 ## Live Demo
 
-- **Web Showcase & Live Supabase Incident Hub:** https://dont-panic-logs.pages.dev
+- **Web Showcase & Live Supabase Incident Hub:** https://dont-panic-logs.flooflogic.workers.dev
 - **Hosted Supabase Project:** `dont-panic-logs` (`https://yfxhnalrblinkipmigei.supabase.co`)
 
 ## What's Inside
